@@ -189,7 +189,7 @@ st.clear()
 ```py
 fruits = {'banana', 'orange', 'mango', 'lemon'}
 fruits.clear()
-print(fruits) # set()
+print(fruits) # set{}
 ```
 
 ### Deleting a Set
@@ -200,6 +200,9 @@ If we want to delete the set itself we use _del_ operator.
 # syntax
 st = {'item1', 'item2', 'item3', 'item4'}
 del st
+
+st1 = {'item1', 'item2', 'item3'}
+del st1
 ```
 
 **Example:**
@@ -274,8 +277,8 @@ Intersection returns a set of items which are in both the sets. See the example
 ```py
 # syntax
 st1 = {'item1', 'item2', 'item3', 'item4'}
-st2 = {'item3', 'item2'}
-st1.intersection(st2) # {'item3', 'item2'}
+st2 = {'item3', 'item2', 'item1'}
+st1.intersection(st2) # {'item3', 'item2', 'item1'}
 ```
 
 **Example:**
@@ -288,6 +291,10 @@ whole_numbers.intersection(even_numbers) # {0, 2, 4, 6, 8, 10}
 python = {'p', 'y', 't', 'h', 'o','n'}
 dragon = {'d', 'r', 'a', 'g', 'o','n'}
 python.intersection(dragon)     # {'o', 'n'}
+
+musbi = {'m', 'u', 's', 'b', 'i'}
+musa = {'m', 'u', 's', 'a'}
+musbi.intersection(musa) # {m, u, s,}
 ```
 
 ### Checking Subset and Super Set
